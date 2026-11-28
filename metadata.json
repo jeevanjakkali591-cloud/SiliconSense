@@ -1,0 +1,8 @@
+{
+  "name": "SiliconSense",
+  "description": "3D VLSI & machine learning analysis platform for approximate 8-bit multipliers with area, accuracy, and OpenROAD physical layout prediction.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
